@@ -19,7 +19,9 @@ opt.hlsearch = true       -- 検索結果をハイライト
 opt.termguicolors = true  -- True colorサポート
 opt.signcolumn = "yes"    -- サインカラムを常に表示
 opt.cursorline = true     -- カーソル行をハイライト
-opt.wrap = false          -- 行の折り返しを無効化
+opt.wrap = true           -- 行の折り返しを有効化
+opt.linebreak = true      -- 単語の区切りで折り返す
+opt.breakindent = true    -- 折り返し行をインデントに揃える
 
 -- ファイル
 opt.swapfile = false      -- スワップファイルを作成しない
