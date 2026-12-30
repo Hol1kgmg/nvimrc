@@ -3,9 +3,9 @@
 .agents/rules/
 .claude/settings.local.json
 
-.env
-.env.local
+.env.keys
 .env*.local
 
 .DS_Store
 *.log
+apm_modules/
