@@ -9,3 +9,6 @@ require("config.custom-command.health-check")
 
 -- Keymap info
 require("config.custom-command.keymap-info")
+
+-- LazyGit
+require("config.custom-command.lazygit")
