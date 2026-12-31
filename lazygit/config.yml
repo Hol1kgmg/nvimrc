@@ -1,0 +1,7 @@
+# nvim内で開いたlazygitにのみ追加で読み込まれる設定（lua/plugins/snacks.lua の LG_CONFIG_FILE で指定）
+customCommands:
+  - key: "Q"
+    context: "global"
+    description: "Quit Neovim"
+    command: nvim --server "$NVIM" --remote-expr "v:lua.require'config.custom-command.lazygit'.quit_nvim()"
+    output: none

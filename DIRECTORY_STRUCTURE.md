@@ -27,6 +27,8 @@ nvimrc/
 │       ├── ui.lua           # UI関連
 │       ├── editor.lua       # 編集機能
 │       ├── navigation.lua   # ナビゲーション
+├── lazygit/
+│   └── config.yml           # nvim内のlazygitに追加する設定（Qでnvimごと終了）
 └── snippets/                # LuaSnipスニペット定義
     ├── lua.lua
     ├── nix.lua
